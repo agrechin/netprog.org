@@ -4,7 +4,7 @@ tags: ["about"]
 date: "2022-03-04"
 ---
 
-I'm Andrey Grechin, a customer-focused IT professional with 20+ years of experience and broad knowledge of IT who translates business goals to technical solutions through individual attention and relationship building. I'm incredibly passionate about Cisco's portfolio, infrastructure and network architectures, system design, cloud-native and cloud-hybrid solutions, DevOps practices, programmability, and APIs.
+I'm Andrei Grechin, a customer-focused IT professional with 20+ years of experience and broad knowledge of IT who translates business goals to technical solutions through individual attention and relationship building. I'm incredibly passionate about Cisco's portfolio, infrastructure and network architectures, system design, cloud-native and cloud-hybrid solutions, DevOps practices, programmability, and APIs.
 
 I have extensive experience in IT infrastructures, data centers, enterprise networking, collaboration, security, computing, and IoT design. I'm also pioneering the Cisco DevNet program, including programmability, automation with solid connections to DevOps practices and tools, and cloud-native and cloud-hybrid technologies. I teach partners and customers and help them with onboarding to the program.
 

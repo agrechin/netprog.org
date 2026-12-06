@@ -24,7 +24,7 @@ home = ["HTML", "RSS", "SearchIndex"]
 post = "/:section/:filename/" # Custom post links, e.g. "/:year/:month/:title/"
 
 [params]
-author = "Andrey Grechin"
+author = "Andrei Grechin"
 subTitle = "Network programmability bits"
 defaultTheme = "dark"                     # default theme when first visit (auto|dark|light)
 
