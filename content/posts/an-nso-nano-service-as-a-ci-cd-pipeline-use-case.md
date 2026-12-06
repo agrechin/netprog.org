@@ -285,7 +285,7 @@ The Nano service plan in WebUI:
 
 Note that the user cannot add the `approved` flag to the service configuration
 because of the statically defined NACM rules in the
-[configs/nacm.xml](https://github.com/andreygrechin/nano/blob/main/configs/nacm.xml) file.
+[configs/nacm.xml](https://github.com/agrechin/nano/blob/main/configs/nacm.xml) file.
 
 The `sla` component is responsible for creating an SPM trigger to track the SLA
 of our service instance.
@@ -560,4 +560,4 @@ learning:
 * [NSO Intermediate and Advanced Topics](https://developer.cisco.com/learning/modules/nso)
 
 Another option is to install NSO in Local Install mode and learn in your own
-pace. For references check [README.md](https://github.com/andreygrechin/nano/blob/main/README.md#Install-NSO).
+pace. For references check [README.md](https://github.com/agrechin/nano/blob/main/README.md#Install-NSO).
